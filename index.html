@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Storia per i Giovani</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f1e8;
+  color: #222;
+}
+
+header {
+  background: linear-gradient(135deg, #263238, #5d4037);
+  color: white;
+  padding: 55px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 42px;
+  margin: 0 0 10px;
+}
+
+header p {
+  font-size: 19px;
+  margin: 0;
+}
+
+nav {
+  background: white;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 14px;
+  position: sticky;
+  top: 0;
+  box-shadow: 0 2px 8px #0002;
+}
+
+nav a {
+  color: #263238;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 20px;
+}
+
+nav a:hover {
+  background: #eee;
+}
+
+main {
+  max-width: 1050px;
+  margin: auto;
+  padding: 35px 18px;
+}
+
+h2 {
+  font-size: 30px;
+  text-align: center;
+}
+
+.intro {
+  text-align: center;
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 5px 18px #0001;
+  border-top: 6px solid #795548;
+}
+
+.card h3 {
+  margin-top: 0;
+  font-size: 23px;
+}
+
+.card ul {
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+.card button {
+  border: 0;
+  background: #5d4037;
+  color: white;
+  padding: 11px 16px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.section {
+  margin: 45px 0;
+}
+
+.quiz {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 5px 18px #0001;
+}
+
+.option {
+  display: block;
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#result {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  background: #263238;
+  color: white;
+  padding: 25px;
+  margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>📜 La Storia per i Giovani</h1>
+  <p>La storia spiegata in modo semplice, dagli 11 ai 13 anni.</p>
+</header>
+
+<nav>
+  <a href="#medie1">1ª Media</a>
+  <a href="#medie2">2ª Media</a>
+  <a href="#medie3">3ª Media</a>
+  <a href="#quiz">🧠 Quiz</a>
+</nav>
+
+<main>
+
+<section class="section">
+  <h2>👋 Benvenuto!</h2>
+
+  <p class="intro">
+    Qui puoi ripassare la storia delle scuole medie attraverso
+    spiegazioni semplici, curiosità e quiz.
+    Scegli la tua classe e inizia a viaggiare nel tempo!
+  </p>
+</section>
+
+<section id="medie1" class="section">
+
+<h2>🏛️ 1ª Media</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🦴 Preistoria</h3>
+<ul>
+<li>Paleolitico</li>
+<li>Neolitico</li>
+<li>Nascita dell'agricoltura</li>
+<li>Prime civiltà</li>
+</ul>
+<button onclick="alert('Presto arriverà una lezione completa sulla Preistoria!')">
+Scopri
+</button>
+</div>
+
+<div class="card">
+<h3>🇪🇬 Antico Egitto</h3>
+<ul>
+<li>Faraoni</li>
+<li>Piramidi</li>
+<li>Geroglifici</li>
+<li>Società egizia</li>
+</ul>
+<button onclick="alert('Presto arriverà una lezione sull’Antico Egitto!')">
+Scopri
+</button>
+</div>
+
+<div class="card">
+<h3>🏛️ Antica Grecia</h3>
+<ul>
+<li>Atene</li>
+<li>Sparta</li>
+<li>Democrazia</li>
+<li>Olimpiadi</li>
+</ul>
+<button onclick="alert('Presto arriverà una lezione sull’Antica Grecia!')">
+Scopri
+</button>
+</div>
+
+<div class="card">
+<h3>🦅 Antica Roma</h3>
+<ul>
+<li>Monarchia</li>
+<li>Repubblica</li>
+<li>Impero</li>
+<li>Vita quotidiana</li>
+</ul>
+<button onclick="alert('Presto arriverà una lezione sull’Antica Roma!')">
+Scopri
+</button>
+</div>
+
+</div>
+</section>
+
+<section id="medie2" class="section">
+
+<h2>🏰 2ª Media</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>⚔️ Medioevo</h3>
+<ul>
+<li>Feudalesimo</li>
+<li>Castelli</li>
+<li>Cavalieri</li>
+<li>Città medievali</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🎨 Rinascimento</h3>
+<ul>
+<li>Umanesimo</li>
+<li>Arte</li>
+<li>Leonardo da Vinci
